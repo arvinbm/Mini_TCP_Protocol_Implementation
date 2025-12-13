@@ -1,0 +1,4 @@
+#ifndef UNTITLED_SENDER_H
+#define UNTITLED_SENDER_H
+
+#endif //UNTITLED_SENDER_H
