@@ -8,5 +8,5 @@ add_executable(TCP_Implementation main.c
         sender.c
         receiver.c
         segment.c
-        connection.c
+        udp_connection.c
 )
