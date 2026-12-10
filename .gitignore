@@ -1,0 +1,10 @@
+# IDE settings
+.idea/
+.vscode/
+
+# CMake build output
+build/
+cmake-build-*/
+
+# OS files
+.DS_Store
